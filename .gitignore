@@ -172,3 +172,5 @@ Thumbs.db
 # Code editor files
 .vscode
 .idea
+.aider*
+logs/
