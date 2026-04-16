@@ -34,7 +34,7 @@ class Filter(Mapping):
             raise InvalidTag("Passed filter contains tags that are not used by 'what'")
 
     def get_filter(self):
-        return dict(self._dict)
+        pass
 
     def __repr__(self):
         return f"{self.__class__.__name__}({self._dict})"
@@ -98,7 +98,7 @@ class Filter(Mapping):
         )
 
     def setdefault(self, key, default=None):
-        return self._dict.setdefault(key, default)
+        pass
 
 
 class Distribution(Filter):
@@ -116,9 +116,7 @@ class Distribution(Filter):
         self._filter()
 
     def _filter(self):
-        self._regexes = load_regexes()
-        temp_regexes = [regex for regex in self._regexes if regex in self]
-        self._regexes = temp_regexes
+        pass
 
     def get_regexes(self):
         return list(self._regexes)

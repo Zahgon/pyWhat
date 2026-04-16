@@ -9,18 +9,11 @@ from pywhat.helper import AvailableTags, InvalidTag, Keys, str_to_key
 
 
 def print_tags(ctx, opts, value):
-    if value:
-        tags = sorted(AvailableTags().get_tags())
-        console = Console()
-        console.print("[bold #D7AFFF]" + "\n".join(tags) + "[/bold #D7AFFF]")
-        sys.exit()
+    pass
 
 
 def print_version(ctx, opts, value):
-    if value:
-        console = Console()
-        console.print(f"PyWhat version [bold #49C3CE]{__version__}[/bold #49C3CE]")
-        sys.exit()
+    pass
 
 
 def create_filter(rarity, include, exclude):
@@ -56,9 +49,7 @@ def create_filter(rarity, include, exclude):
 
 
 def get_text(ctx, opts, value):
-    if not value and not click.get_text_stream("stdin").isatty():
-        return click.get_text_stream("stdin").read().strip()
-    return value
+    pass
 
 
 @click.command(

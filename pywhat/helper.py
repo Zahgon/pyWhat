@@ -67,7 +67,7 @@ class CaseInsensitiveSet(collections.abc.Set):
             self._elements = set(map(self._lower, iterable))
 
     def _lower(self, value):
-        return value.lower() if isinstance(value, str) else value
+        pass
 
     def __contains__(self, value):
         return self._lower(value) in self._elements
@@ -82,18 +82,18 @@ class CaseInsensitiveSet(collections.abc.Set):
         return self._elements.__repr__()
 
     def issubset(self, other):
-        return all(value in other for value in self)
+        pass
 
 
 class Keys(Enum):
     def NAME(match):
-        return match["Regex Pattern"]["Name"]
+        pass
 
     def RARITY(match):
-        return match["Regex Pattern"]["Rarity"]
+        pass
 
     def MATCHED(match):
-        return match["Matched"]
+        pass
 
     NONE = auto()
 
